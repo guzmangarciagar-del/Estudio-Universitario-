@@ -1,11 +1,23 @@
-# Estudio-Universitario-
-# Dashboard de Estudio y Análisis: Derecho e Instituciones de la Unión Europea
+# MAREA — Web de proyecto europeo
 
-Este repositorio contiene el código fuente y los flujos de automatización para una plataforma web personal diseñada para optimizar el estudio, análisis y seguimiento de la legislación, jurisprudencia y estructura institucional de la Unión Europea (UE).
+Plantilla de una sola página (`index.html`, sin dependencias de build) pensada para un proyecto financiado por la Unión Europea (estilo Horizonte Europa). Todo el contenido es ficticio: nombre del proyecto, socios, importes, número de convenio, etc. Sustitúyelo por los datos reales de tu proyecto antes de publicarlo.
 
-El proyecto combina una interfaz limpia en HTML/CSS con scripts de gestión de datos para estructurar contenidos académicos complejos y facilitar la preparación de evaluaciones de nivel universitario.
+## Publicar en GitHub Pages
 
-## 🚀 Características del Proyecto
+1. Crea un repositorio nuevo en GitHub y sube `index.html` (y este `README.md` si quieres).
+2. En el repositorio: **Settings → Pages**.
+3. En "Build and deployment", selecciona **Deploy from a branch**.
+4. Elige la rama `main` y la carpeta `/ (root)` → **Save**.
+5. Espera 1–2 minutos. La web quedará publicada en:
+   `https://TU-USUARIO.github.io/TU-REPOSITORIO/`
 
-- **Panel de Control Integrado:** Interfaz web centralizada para organizar módulos temáticos (Derecho de la UE, Mercado Único, Relaciones Exteriores y Sistema Institucional).
-- **Automatización de Flujos:** Scripts diseñados para procesar, sintetizar y estruct
+## Personalizar
+
+Todo está en un único archivo `index.html`:
+- **Tokens de diseño** (colores, tipografías): arriba del todo del `<style>`, en `:root`.
+- **Textos**: busca las secciones `<section id="...">` (misión, paquetes, consorcio, impacto, noticias, financiación, contacto).
+- **Socios y mapa de nodos**: en `#inicio` (hero) y `#consorcio` — cambia coordenadas, banderas y nombres.
+- **Logotipo / emblema UE**: son SVG inline, fáciles de recolorear o sustituir.
+
+No usa frameworks ni build steps: puedes editarlo directamente y refrescar el navegador.
+
